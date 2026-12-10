@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GalaxyS26Agent</string>
+    <string name="accessibility_service_description">화면 UI를 확인하고 승인된 조작을 보조하는 접근성 서비스입니다.</string>
+</resources>
